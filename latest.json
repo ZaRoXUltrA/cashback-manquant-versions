@@ -1,0 +1,8 @@
+{
+ "version": "1.6.0",
+ "file": "Setup Cashback manquant 1.6.0.exe",
+ "sha256": "ac30e64740f3f4921289dbc8155ccfe00cb8b16534f11d749a05f8eb12f6c18e",
+ "notes": "Réclamations « Payée » : chaque versement R&R est relié à sa réclamation. Alertes pour un achat validé à 0 € ou une réclamation acceptée mais jamais versée. Commandes à ton nom transférées par un proche retrouvées. Analyse et mises à jour plus fiables.",
+ "date": "2026-12-19",
+ "signature": "AQGWHGxX84JonDor01ETbfCJ2OqS_fmrcU4V4ASUHt-5Cm-x8sxar8a4-DbZMokRwT8wtPimDSWiAwevaH97Dw"
+}
